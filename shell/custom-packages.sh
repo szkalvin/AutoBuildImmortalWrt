@@ -227,4 +227,4 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-ttyd luci-i18n-ttyd-zh-cn"
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-ramfree luci-i18n-ramfree-zh-cn"
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-tailscale tailscale"
 # 以下为第三方包，需确认 store 集成可用: luci-app-nikki luci-app-nikki-concord luci-app-oxidns luci-app-sing
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-nikki luci-app-nikki-concord luci-app-oxidns luci-app-sing"
+#CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-nikki-concord luci-app-oxidns luci-app-sing"  # 第三方包不在imm仓库,构建会报错;刷完手动装: oxidns: curl -fsSL https://oxidns.org/install.sh | sh
