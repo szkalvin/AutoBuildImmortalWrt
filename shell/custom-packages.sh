@@ -217,7 +217,7 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-bandix luci-i18n-bandix-zh-cn"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-zerotier-zh-cn"
 
 # ===== szkalvin 123.1 实际使用插件 (2026-12-17) =====
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES bash vim-full tar"
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES bash vim-full tar ip-full unzip"
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-theme-argon luci-app-argon-config luci-i18n-argon-config-zh-cn"
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-dockerman luci-i18n-dockerman-zh-cn"
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-diskman luci-i18n-diskman-zh-cn"
