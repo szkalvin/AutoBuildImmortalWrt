@@ -43,7 +43,7 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-nikki-zh-cn"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-homeproxy-zh-cn"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES geoview xray-core sing-box hysteria luci-i18n-passwall-zh-cn"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-openclash luci-compat"
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES kmod-tun kmod-inet-diag kmod-nft-tproxy bash curl ip-full unzip vim-full tar python3 jq coreutils hdparm easytier luci-app-easytier luci-i18n-easytier-zh-cn tailscale luci-app-tailscale luci-i18n-tailscale-zh-cn"
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES kmod-tun kmod-inet-diag kmod-nft-tproxy bash curl ip-full unzip vim-full tar python3 jq coreutils hdparm tailscale"
 # VPN
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-proto-wireguard"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-tailscale-community luci-i18n-tailscale-community-zh-cn"
